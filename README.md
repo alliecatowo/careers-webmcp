@@ -1,5 +1,7 @@
 # Careers WebMCP
 
+[![CI](https://github.com/alliecatowo/careers-webmcp/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/careers-webmcp/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 <p align="center">
   <img src="docs/media/hero.gif" alt="An agent fills out the Northwind candidate account form live, then a banner reads: Your details are filled in — nothing to type. Your move." width="800">
 </p>
